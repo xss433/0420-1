@@ -12,9 +12,9 @@ from django.contrib import auth
 
 # Create your views here.
 def index(request):
-    User.objects.create(username='runboo123',password='123')
-    User.objects.create_user(username='runbooo',password='123')
-    User.objects.create_superuser(username='runboooo',password='123',email='runboo@163.com')
+    User.objects.create(username='433',password='123')
+    User.objects.create_user(username='433433',password='123')
+    User.objects.create_superuser(username='433433433',password='123',email='runboo@163.com')
     blogs = Blog.objects.all()
     return render(request, 'index.html', context={"blogs": blogs})
 
